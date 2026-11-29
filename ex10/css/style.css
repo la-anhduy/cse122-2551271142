@@ -1,0 +1,146 @@
+:root {
+  --xanh-la: #0F766E;
+  --xam-nhat: #E2E8F0;
+  --bien-input: #CBD5E1;
+  --chu-nhan: #334E68;
+  --chu-mo: #475569;
+  --nen-trang: #EEF2F7;
+  --chu-input: #1E293B;
+}
+
+body {
+  margin: 0;
+  padding: 32px 16px;
+  background: var(--nen-trang);
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.the-form {
+  box-sizing: border-box;
+  width: 660px;
+  max-width: 100%;
+  background: #FFFFFF;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.the-form header {
+  padding: 20px 26px;
+  background: var(--xanh-la);
+  color: #FFFFFF;
+}
+
+.the-form header h2 {
+  margin: 0 0 6px;
+  font-size: 22px;
+}
+
+.the-form header p {
+  margin: 0;
+  font-size: 14px;
+  opacity: 0.92;
+}
+
+.the-form form {
+  padding: 20px 26px 26px;
+}
+
+form > * + * {
+  margin-top: 18px;
+}
+
+.dong-2-cot {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.truong label {
+  display: block;
+  margin: 0 0 6px;
+  color: var(--chu-nhan);
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.truong input,
+.truong select,
+.truong textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px 12px;
+  background: #FFFFFF;
+  border: 1px solid var(--bien-input);
+  border-radius: 6px;
+  color: var(--chu-input);
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.truong textarea {
+  resize: vertical;
+}
+
+.dong-checkbox {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 16px;
+}
+
+.dong-checkbox input {
+  justify-self: center;
+  width: 16px;
+  height: 16px;
+}
+
+.dong-checkbox label {
+  color: var(--chu-mo);
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: right;
+}
+
+.dong-nut {
+  display: flex;
+  gap: 12px;
+}
+
+.dong-nut button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: bold;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.dong-nut button[type="submit"] {
+  background: var(--xanh-la);
+  color: #FFFFFF;
+}
+
+.dong-nut button[type="reset"] {
+  background: var(--xam-nhat);
+  color: var(--chu-nhan);
+}
+
+@media (max-width: 640px) {
+  .dong-2-cot,
+  .dong-checkbox {
+    grid-template-columns: 1fr;
+  }
+  .dong-checkbox input {
+    justify-self: start;
+  }
+  .dong-checkbox label {
+    text-align: left;
+  }
+}
