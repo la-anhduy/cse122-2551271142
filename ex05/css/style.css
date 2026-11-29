@@ -1,0 +1,81 @@
+:root {
+  --hong-dam: #C2185B;
+  --hong-nhat: #FFC0CB;
+  --xanh-duong: #0000EE;
+  --chu-den: #000000;
+}
+
+body {
+  margin: 0;
+  background: #FFFFFF;
+  color: var(--chu-den);
+}
+
+.bai-viet {
+  box-sizing: border-box;
+  width: 820px;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.bai-viet h1 {
+  margin: 0 0 22px;
+  color: var(--hong-dam);
+  font-size: 26px;
+  text-align: center;
+}
+
+.bo-cuc-2-cot {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 24px;
+}
+
+.cot-trai img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.nhan-muc {
+  display: inline-block;
+  margin: 0 0 10px;
+  padding: 4px 10px;
+  background: var(--hong-nhat);
+  color: var(--chu-den);
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.ds-vuong,
+.ds-tron {
+  margin: 0 0 18px;
+  padding-left: 20px;
+  line-height: 1.9;
+}
+
+.ds-vuong {
+  list-style-type: square;
+}
+
+.ds-tron {
+  list-style-type: circle;
+}
+
+.ban-quyen {
+  margin: 16px 0 0;
+  color: var(--xanh-duong);
+  text-align: center;
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .bo-cuc-2-cot {
+    grid-template-columns: 1fr;
+  }
+  .cot-trai img {
+    max-width: 220px;
+    margin: 0 auto;
+  }
+}
