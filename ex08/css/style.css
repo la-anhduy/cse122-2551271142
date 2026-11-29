@@ -1,0 +1,128 @@
+:root {
+  --xanh-duong: #1668C1;
+  --nen-trang: #EEF2F7;
+  --nen-menu: #E9F1FB;
+  --nen-noi-dung: #FAFCFE;
+  --chu-than: #444444;
+  --chu-mo: #8A94A6;
+  --ke-cham: #C9D4E2;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 24px 16px;
+  background: var(--nen-trang);
+  color: var(--chu-than);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.trang {
+  max-width: 960px;
+  margin: 0 auto;
+  background: var(--nen-noi-dung);
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.1);
+}
+
+.dau-trang {
+  padding: 18px 24px 14px;
+  background: #FBFDFF;
+  border-bottom: 3px solid var(--xanh-duong);
+}
+
+.dau-trang h1 {
+  margin: 0;
+  color: var(--xanh-duong);
+  font-size: 24px;
+}
+
+.bo-cuc {
+  display: grid;
+  grid-template-columns: 210px 1fr;
+}
+
+.menu {
+  padding: 18px 16px 24px;
+  background: var(--nen-menu);
+}
+
+.nhan {
+  margin: 0 0 12px;
+  color: var(--chu-mo);
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.menu a {
+  display: block;
+  margin: 0 0 13px;
+  color: var(--xanh-duong);
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.menu a:hover {
+  text-decoration: underline;
+}
+
+.noi-dung {
+  padding: 20px 22px 34px;
+}
+
+.chuyen-muc + .chuyen-muc {
+  margin-top: 14px;
+}
+
+.tieu-de-muc {
+  margin: 0 0 18px;
+  padding: 8px 12px;
+  background: var(--xanh-duong);
+  color: #FFFFFF;
+  font-size: 14px;
+  font-weight: normal;
+}
+
+.bai-viet {
+  display: flow-root;
+  margin: 0 0 18px;
+  padding: 0 0 18px;
+  border-bottom: 1px dotted var(--ke-cham);
+}
+
+.bai-viet img {
+  float: right;
+  width: 140px;
+  height: auto;
+  margin: 0 0 8px 16px;
+}
+
+.bai-viet h3 {
+  margin: 0 0 8px;
+  color: var(--xanh-duong);
+  font-size: 14px;
+}
+
+.bai-viet p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+@media (max-width: 640px) {
+  .bo-cuc {
+    grid-template-columns: 1fr;
+  }
+  .menu {
+    padding-bottom: 6px;
+  }
+  .bai-viet img {
+    float: none;
+    display: block;
+    margin: 0 0 10px;
+  }
+}
