@@ -1,0 +1,136 @@
+:root {
+  --xanh-chu: #1565C0;
+  --xanh-tham: #0D3F7A;
+  --trang: #FFFFFF;
+  --nen-trang: #EEF2F7;
+  --gach-muc: #E3EBF5;
+  --chu-than: #333333;
+}
+
+body {
+  margin: 0;
+  padding: 32px 16px;
+  background: var(--nen-trang);
+  color: var(--chu-than);
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.the-cv {
+  box-sizing: border-box;
+  width: 860px;
+  max-width: 100%;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.cot-trai {
+  padding: 32px 22px;
+  background: linear-gradient(180deg, var(--xanh-chu), var(--xanh-tham));
+  color: var(--trang);
+  text-align: center;
+}
+
+.avatar {
+  box-sizing: border-box;
+  width: 110px;
+  height: 110px;
+  margin: 0 auto 16px;
+  background: var(--trang);
+  color: var(--xanh-chu);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 38px;
+  font-weight: bold;
+}
+
+.ho-ten {
+  margin: 0;
+  font-size: 20px;
+}
+
+.chuc-danh {
+  margin: 6px 0 0;
+  font-size: 13px;
+  font-style: italic;
+  opacity: 0.85;
+}
+
+.thong-tin {
+  box-sizing: border-box;
+  width: 236px;
+  max-width: 100%;
+  margin: 28px auto 0;
+  padding: 0;
+  list-style: none;
+  text-align: left;
+  font-size: 13px;
+}
+
+.thong-tin li {
+  margin-bottom: 12px;
+}
+
+.icon {
+  margin-right: 8px;
+  font-size: 12px;
+}
+
+.cot-phai {
+  padding: 24px 28px;
+  background: var(--trang);
+}
+
+.cot-phai h3 {
+  margin: 22px 0 12px;
+  padding-bottom: 6px;
+  color: var(--xanh-chu);
+  font-size: 15px;
+  border-bottom: 2px solid var(--gach-muc);
+}
+
+.cot-phai h3:first-child {
+  margin-top: 0;
+}
+
+.cot-phai p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.chip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.chip li {
+  padding: 6px 14px;
+  background: var(--gach-muc);
+  color: var(--xanh-chu);
+  font-size: 13px;
+  border-radius: 999px;
+}
+
+.lien-ket a {
+  color: var(--xanh-chu);
+}
+
+@media (max-width: 640px) {
+  .the-cv {
+    grid-template-columns: 1fr;
+  }
+}
