@@ -1,0 +1,110 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff7ed;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+    color: #1f2937;
+}
+
+.the-dk {
+    width: 560px;
+    max-width: 100%;
+    background-color: #FFFFFF;
+    border: 1px solid #fed7aa;
+    border-radius: 12px;
+    padding: 26px 28px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.the-dk h1 {
+    color: #c2410c;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.mo-ta {
+    color: #6b7280;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.truong {
+    margin-bottom: 14px;
+}
+
+.truong label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    color: #374151;
+    margin-bottom: 6px;
+}
+
+.truong input {
+    width: 100%;
+    height: 40px;
+    padding: 0 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #111827;
+    background-color: #ffffff;
+    outline: none;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.truong input:focus {
+    border-color: #ea580c;
+}
+
+.truong input.loi {
+    border: 2px solid #dc2626;
+    background-color: #fef2f2;
+}
+
+.truong input.ok {
+    border: 2px solid #16a34a;
+    background-color: #ffffff;
+}
+
+.tb {
+    font-size: 12.5px;
+    margin-top: 5px;
+    min-height: 16px;
+}
+
+.tb.loi {
+    color: #dc2626;
+}
+
+.tb.ok {
+    color: #16a34a;
+}
+
+button[type="submit"] {
+    width: 100%;
+    height: 42px;
+    margin-top: 6px;
+    background-color: #c2410c;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: #9a3412;
+}
