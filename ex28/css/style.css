@@ -1,0 +1,8 @@
+.container {
+    max-width: 900px;
+}
+
+.carousel-item img {
+    height: 360px;
+    object-fit: cover;
+}

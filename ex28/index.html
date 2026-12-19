@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 28 - Trình chiếu ảnh Carousel &amp; Tabs</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-1">
+    <main class="container py-7">
+        <h1 class="text-center fg-primary fw-bold mb-7">Khám phá điểm đến</h1>
+
+        <div id="trinh" class="carousel carousel-overlay slide rounded overflow-hidden shadow" data-bs-autoplay="true">
+            <div class="carousel-inner">
+                <div class="carousel-item position-relative active">
+                    <img src="images/1-vinh-ha-long.jpg" class="d-block w-100" alt="Vịnh Hạ Long">
+                    <div class="position-absolute bottom-0 start-50 translate-middle-x mb-12 bg-black bg-opacity-50 fg-white text-center rounded px-7 py-3">
+                        <h5>Vịnh Hạ Long</h5>
+                        <p class="mb-0">Kỳ quan thiên nhiên thế giới</p>
+                    </div>
+                </div>
+
+                <div class="carousel-item position-relative">
+                    <img src="images/2-son-doong.jpg" class="d-block w-100" alt="Hang Sơn Đoòng">
+                    <div class="position-absolute bottom-0 start-50 translate-middle-x mb-12 bg-black bg-opacity-50 fg-white text-center rounded px-7 py-3">
+                        <h5>Hang Sơn Đoòng</h5>
+                        <p class="mb-0">Khám phá lòng đất kỳ vĩ</p>
+                    </div>
+                </div>
+
+                <div class="carousel-item position-relative">
+                    <img src="images/3-thac-ban-gioc.jpg" class="d-block w-100" alt="Thác Bản Giốc">
+                    <div class="position-absolute bottom-0 start-50 translate-middle-x mb-12 bg-black bg-opacity-50 fg-white text-center rounded px-7 py-3">
+                        <h5>Thác Bản Giốc</h5>
+                        <p class="mb-0">Vẻ đẹp biên cương Việt Nam</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-overlay-controls">
+                <button class="btn-icon btn-subtle theme-secondary" type="button" data-bs-target="#trinh" data-bs-slide="prev">
+                    <span class="carousel-icon-prev" aria-hidden="true"></span>
+                    <span class="visually-hidden">Trước</span>
+                </button>
+
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#trinh" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#trinh" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#trinh" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                </div>
+
+                <button class="btn-icon btn-subtle theme-secondary" type="button" data-bs-target="#trinh" data-bs-slide="next">
+                    <span class="carousel-icon-next" aria-hidden="true"></span>
+                    <span class="visually-hidden">Tiếp</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="d-flex justify-content-center mt-9">
+            <ul class="nav nav-pills" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" type="button" data-bs-toggle="tab" data-bs-target="#t1" role="tab" aria-controls="t1" aria-selected="true">Giới thiệu</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" type="button" data-bs-toggle="tab" data-bs-target="#t2" role="tab" aria-controls="t2" aria-selected="false">Lịch trình</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" type="button" data-bs-toggle="tab" data-bs-target="#t3" role="tab" aria-controls="t3" aria-selected="false">Chi phí</button>
+                </li>
+            </ul>
+        </div>
+
+        <div class="tab-content bg-body border p-7 mt-5 rounded shadow-sm">
+            <div class="tab-pane show active" id="t1" role="tabpanel">
+                Hành trình khám phá các danh thắng nổi tiếng Việt Nam với dịch vụ tiêu chuẩn 4 sao.
+            </div>
+            <div class="tab-pane" id="t2" role="tabpanel">
+                Ngày 1: Hà Nội - Hạ Long. Ngày 2: Quảng Bình - Sơn Đoòng. Ngày 3: Cao Bằng - Bản Giốc.
+            </div>
+            <div class="tab-pane" id="t3" role="tabpanel">
+                Trọn gói 4.900.000đ/người (đã bao gồm vé tham quan, khách sạn và xe đưa đón).
+            </div>
+        </div>
+    </main>
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
