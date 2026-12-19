@@ -1,0 +1,94 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 36px 20px;
+    background-color: #f8fafc;
+    color: #0f172a;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.thu-vien {
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.tieu-de-trang {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.tieu-de-trang h1 {
+    margin: 0 0 8px;
+    font-size: 24px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.tieu-de-trang p {
+    margin: 0;
+    font-size: 13.5px;
+    color: #64748b;
+}
+
+.luoi-anh {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.o-anh {
+    position: relative;
+    margin: 0;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.12);
+    cursor: pointer;
+    background-color: #0f172a;
+}
+
+.o-anh img {
+    display: block;
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.o-anh:hover img {
+    transform: scale(1.12);
+}
+
+.lop-phu {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 28px 14px 12px;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0));
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+    pointer-events: none;
+    transition: padding-bottom 0.3s ease;
+}
+
+.o-anh:hover .lop-phu {
+    padding-bottom: 16px;
+}
+
+@media (max-width: 768px) {
+    .luoi-anh {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .luoi-anh {
+        grid-template-columns: 1fr;
+    }
+}

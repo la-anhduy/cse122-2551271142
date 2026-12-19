@@ -1,0 +1,140 @@
+:root {
+    --nen: #ffffff;
+    --chu: #0f172a;
+    --the: #f1f5f9;
+    --vien: #e2e8f0;
+    --nhan: #2563eb;
+    --chu-mo: #475569;
+    --nen-gat: #cbd5e1;
+}
+
+body.toi {
+    --nen: #0f172a;
+    --chu: #e2e8f0;
+    --the: #1e293b;
+    --vien: #334155;
+    --nhan: #60a5fa;
+    --chu-mo: #94a3b8;
+    --nen-gat: #60a5fa;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 36px 20px;
+    background-color: var(--nen);
+    color: var(--chu);
+    font-family: "Segoe UI", Arial, sans-serif;
+    transition: background-color 0.35s ease, color 0.35s ease;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.khung-trang {
+    width: 100%;
+    max-width: 720px;
+}
+
+.thanh-dau {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-bottom: 18px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid var(--vien);
+    transition: border-color 0.35s ease;
+}
+
+.thanh-dau h1 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+/* Nút gạt hình viên thuốc 64px x 32px */
+.cong-gat {
+    position: relative;
+    width: 64px;
+    height: 32px;
+    padding: 0;
+    border: none;
+    border-radius: 999px;
+    background-color: var(--nen-gat);
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background-color 0.3s ease;
+}
+
+.cong-gat:focus-visible {
+    outline: 2px solid var(--nhan);
+    outline-offset: 3px;
+}
+
+.cham-tron {
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: #ffffff;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.25);
+    transition: transform 0.3s ease;
+}
+
+body.toi .cham-tron {
+    transform: translateX(32px);
+}
+
+.danh-sach-the {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.the {
+    background-color: var(--the);
+    border: 1px solid var(--vien);
+    border-radius: 10px;
+    padding: 18px 20px;
+    transition: background-color 0.35s ease, border-color 0.35s ease;
+}
+
+.the h2 {
+    margin: 0 0 8px;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--nhan);
+    transition: color 0.35s ease;
+}
+
+.the p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--chu);
+    transition: color 0.35s ease;
+}
+
+.the code {
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 0.92em;
+    padding: 1px 5px;
+    border-radius: 4px;
+    background-color: var(--vien);
+    color: var(--chu);
+    transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+.trang-thai {
+    margin: 18px 0 0;
+    font-size: 13px;
+    color: var(--chu-mo);
+    transition: color 0.35s ease;
+}
